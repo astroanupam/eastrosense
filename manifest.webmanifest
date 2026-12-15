@@ -1,0 +1,23 @@
+{
+ "id": "./",
+ "name": "ASTROSENSE — Astrology Research and Training Simulator",
+ "short_name": "ASTROSENSE",
+ "description": "Predictive astrology research lab, in your browser: record answers, test Sutras and Astrologics, validate predictions. Developed by Anupam Shukla (www.astrosutras.in).",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b0f1a",
+ "theme_color": "#0b0f1a",
+ "categories": [
+  "education",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
