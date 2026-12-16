@@ -1,6 +1,6 @@
-// ASTROSENSE (browser edition) works offline: this keeps the app's files in the cache "astrosense-7b83d163d88f67a3".
+// ASTROSENSE (browser edition) works offline: this keeps the app's files in the cache "astrosense-9b7660fa90c32cf1".
 // A new upload changes this file; the browser then fetches the new files and drops the old ones. Your data is never cached here.
-const CACHE = "astrosense-7b83d163d88f67a3";
+const CACHE = "astrosense-9b7660fa90c32cf1";
 const FILES = ["./","index.html","app.js","app.css","swisseph.wasm","swisseph.data","browser-seed.json","places.json","manifest.webmanifest","icon.png"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys()
